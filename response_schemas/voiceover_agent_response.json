@@ -1,0 +1,41 @@
+{
+  "agent_name": "Voiceover Agent",
+  "agent_id": "699ff343dbc09681c218d336",
+  "description": "Generates voiceover narration text with timing cues, tone/emotion directions, pacing notes, and pronunciation guidance for each scene",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "voiceover_style": "string",
+    "recording_notes": "string",
+    "total_word_count": "number",
+    "scenes": [
+      {
+        "scene_number": "number",
+        "timing_cue": "string",
+        "emotion_direction": "string",
+        "narration_text": "string",
+        "pacing_notes": "string",
+        "pronunciation_guide": "string"
+      }
+    ],
+    "closing_direction": "string"
+  },
+  "example_response": {
+    "voiceover_style": "Overall voiceover style and tone direction",
+    "recording_notes": "General recording session notes and setup",
+    "total_word_count": 150,
+    "scenes": [
+      {
+        "scene_number": 1,
+        "timing_cue": "[0:00-0:15]",
+        "emotion_direction": "Tone and emotion direction for this section",
+        "narration_text": "The actual voiceover narration text",
+        "pacing_notes": "Pacing and delivery notes",
+        "pronunciation_guide": "Pronunciation guidance for any tricky words"
+      }
+    ],
+    "closing_direction": "Final direction for the closing narration"
+  },
+  "schema_file": "response_schemas/voiceover_agent_response.json"
+}

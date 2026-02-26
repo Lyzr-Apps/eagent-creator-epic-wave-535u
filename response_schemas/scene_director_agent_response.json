@@ -1,0 +1,45 @@
+{
+  "agent_name": "Scene Director Agent",
+  "agent_id": "699ff3435dcf443c546ef752",
+  "description": "Creates detailed scene-by-scene visual descriptions including camera angles, settings, character positions, props, lighting, and on-screen text directions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "visual_style_summary": "string",
+    "color_palette": "string",
+    "scenes": [
+      {
+        "scene_number": "number",
+        "scene_title": "string",
+        "setting": "string",
+        "camera_angle": "string",
+        "lighting": "string",
+        "characters_positions": "string",
+        "props_elements": "string",
+        "onscreen_text": "string",
+        "mood_notes": "string"
+      }
+    ],
+    "production_notes": "string"
+  },
+  "example_response": {
+    "visual_style_summary": "Overall visual style and mood for the video",
+    "color_palette": "Recommended color palette for the video",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "scene_title": "Title/description of the scene",
+        "setting": "Location and environment description",
+        "camera_angle": "Camera angle and movement",
+        "lighting": "Lighting setup and mood",
+        "characters_positions": "Character/presenter positions and movements",
+        "props_elements": "Required props and set elements",
+        "onscreen_text": "On-screen text, graphics, or overlay directions",
+        "mood_notes": "Mood and atmosphere notes"
+      }
+    ],
+    "production_notes": "General production and equipment notes"
+  },
+  "schema_file": "response_schemas/scene_director_agent_response.json"
+}

@@ -1,0 +1,54 @@
+{
+  "workflow_name": "ScriptCraft AI Video Script & Production Studio",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Video Brief Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Video Production Manager",
+      "nodeCategory": "agent",
+      "agent_id": "699ff3705dcf443c546ef75a"
+    },
+    {
+      "id": "script_writer",
+      "type": "Agent",
+      "label": "Script Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699ff343e4985aaca897d383"
+    },
+    {
+      "id": "scene_director",
+      "type": "Agent",
+      "label": "Scene Director Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699ff3435dcf443c546ef752"
+    },
+    {
+      "id": "voiceover_agent",
+      "type": "Agent",
+      "label": "Voiceover Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699ff343dbc09681c218d336"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Production Package Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "script_writer" },
+    { "source": "manager_agent", "target": "scene_director" },
+    { "source": "manager_agent", "target": "voiceover_agent" },
+    { "source": "script_writer", "target": "output_node" },
+    { "source": "scene_director", "target": "output_node" },
+    { "source": "voiceover_agent", "target": "output_node" }
+  ]
+}

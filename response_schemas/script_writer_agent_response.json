@@ -1,0 +1,39 @@
+{
+  "agent_name": "Script Writer Agent",
+  "agent_id": "699ff343e4985aaca897d383",
+  "description": "Writes the full video script including dialogue, narration beats, transitions, and structural pacing based on user's video brief",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "script_title": "string",
+    "total_estimated_duration": "string",
+    "scenes": [
+      {
+        "scene_number": "number",
+        "scene_title": "string",
+        "duration": "string",
+        "transition": "string",
+        "narration": "string",
+        "direction_notes": "string"
+      }
+    ],
+    "closing_notes": "string"
+  },
+  "example_response": {
+    "script_title": "Title of the video script",
+    "total_estimated_duration": "Estimated total duration of the script",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "scene_title": "Title of the scene",
+        "duration": "Estimated duration of this scene",
+        "transition": "Transition direction (e.g., FADE IN, CUT TO)",
+        "narration": "Narration/dialogue text for the scene",
+        "direction_notes": "Additional direction notes for the scene"
+      }
+    ],
+    "closing_notes": "Any closing production notes or CTA"
+  },
+  "schema_file": "response_schemas/script_writer_agent_response.json"
+}

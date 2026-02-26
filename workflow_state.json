@@ -1,0 +1,59 @@
+{
+  "workflow_name": "ScriptCraft AI Video Script & Production Studio",
+  "status": "complete",
+  "agents": {
+    "manager": {
+      "agent_id": "699ff3705dcf443c546ef75a",
+      "name": "Video Production Manager",
+      "type": "manager",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "managed_agents": [
+        "699ff343e4985aaca897d383",
+        "699ff3435dcf443c546ef752",
+        "699ff343dbc09681c218d336"
+      ],
+      "response_schema": "response_schemas/video_production_manager_response.json"
+    },
+    "script_writer": {
+      "agent_id": "699ff343e4985aaca897d383",
+      "name": "Script Writer Agent",
+      "type": "sub-agent",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "temperature": 0.75,
+      "top_p": 0.95,
+      "response_schema": "response_schemas/script_writer_agent_response.json"
+    },
+    "scene_director": {
+      "agent_id": "699ff3435dcf443c546ef752",
+      "name": "Scene Director Agent",
+      "type": "sub-agent",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "response_schema": "response_schemas/scene_director_agent_response.json"
+    },
+    "voiceover": {
+      "agent_id": "699ff343dbc09681c218d336",
+      "name": "Voiceover Agent",
+      "type": "sub-agent",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "response_schema": "response_schemas/voiceover_agent_response.json"
+    }
+  },
+  "capabilities": {
+    "image_output": false,
+    "voice": false,
+    "file_output": false,
+    "knowledge_base": false,
+    "tools": false,
+    "scheduler": false
+  }
+}

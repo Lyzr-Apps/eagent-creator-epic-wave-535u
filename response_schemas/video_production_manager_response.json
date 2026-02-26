@@ -1,0 +1,124 @@
+{
+  "agent_name": "Video Production Manager",
+  "agent_id": "699ff3705dcf443c546ef75a",
+  "description": "Coordinates script writing, scene direction, and voiceover generation sub-agents; aggregates their outputs into a unified production package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "project_title": "string",
+    "brief_summary": "string",
+    "script": {
+      "script_title": "string",
+      "total_estimated_duration": "string",
+      "scenes": [
+        {
+          "scene_number": "number",
+          "scene_title": "string",
+          "duration": "string",
+          "transition": "string",
+          "narration": "string",
+          "direction_notes": "string"
+        }
+      ],
+      "closing_notes": "string"
+    },
+    "scene_descriptions": {
+      "visual_style_summary": "string",
+      "color_palette": "string",
+      "scenes": [
+        {
+          "scene_number": "number",
+          "scene_title": "string",
+          "setting": "string",
+          "camera_angle": "string",
+          "lighting": "string",
+          "characters_positions": "string",
+          "props_elements": "string",
+          "onscreen_text": "string",
+          "mood_notes": "string"
+        }
+      ],
+      "production_notes": "string"
+    },
+    "voiceover": {
+      "voiceover_style": "string",
+      "recording_notes": "string",
+      "total_word_count": "number",
+      "scenes": [
+        {
+          "scene_number": "number",
+          "timing_cue": "string",
+          "emotion_direction": "string",
+          "narration_text": "string",
+          "pacing_notes": "string",
+          "pronunciation_guide": "string"
+        }
+      ],
+      "closing_direction": "string"
+    },
+    "assembly_guide": "string"
+  },
+  "example_response": {
+    "project_title": "Title of the video production project",
+    "brief_summary": "Summary of the user's video brief",
+    "script": {
+      "script_title": "sample string",
+      "total_estimated_duration": "sample string",
+      "scenes": [
+        {
+          "scene_number": 0,
+          "scene_title": "sample string",
+          "duration": "sample string",
+          "transition": "sample string",
+          "narration": "sample string",
+          "direction_notes": "sample string"
+        }
+      ],
+      "closing_notes": "sample string"
+    },
+    "scene_descriptions": {
+      "visual_style_summary": "sample string",
+      "color_palette": "sample string",
+      "scenes": [
+        {
+          "scene_number": 0,
+          "scene_title": "sample string",
+          "setting": "sample string",
+          "camera_angle": "sample string",
+          "lighting": "sample string",
+          "characters_positions": "sample string",
+          "props_elements": "sample string",
+          "onscreen_text": "sample string",
+          "mood_notes": "sample string"
+        }
+      ],
+      "production_notes": "sample string"
+    },
+    "voiceover": {
+      "voiceover_style": "sample string",
+      "recording_notes": "sample string",
+      "total_word_count": 0,
+      "scenes": [
+        {
+          "scene_number": 0,
+          "timing_cue": "sample string",
+          "emotion_direction": "sample string",
+          "narration_text": "sample string",
+          "pacing_notes": "sample string",
+          "pronunciation_guide": "sample string"
+        }
+      ],
+      "closing_direction": "sample string"
+    },
+    "assembly_guide": "Integrated production document combining script, scene directions, and voiceover in sequential order"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
